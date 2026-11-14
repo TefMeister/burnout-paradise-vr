@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-11-07 (estate sweep) — CHECK-IN.** Inbox empty; one combined search found no Burnout Paradise VR mod (only a vorpX guide). Nothing new.
+**Last `/gr` pass: 2026-11-14 (check-ins beside the Keeper's sweep of the same day) — CHECK-IN.** Inbox empty; one search found no Burnout Paradise VR mod (vorpX guide only). Nothing new.
+
+_Previous: **Last `/gr` pass: 2026-11-07 (estate sweep) — CHECK-IN.** Inbox empty; one combined search found no Burnout Paradise VR mod (only a vorpX guide). Nothing new._
 
 _Previous: **Last `/gr` pass: 2026-10-27 — CHECK-IN (inbox only).** Drained one /gs note: an off-vocabulary tag in the 2026-10-26 decomp topic is now `[inferred-static 2026-10-26]`. No new research (a full pass ran yesterday)._
 
