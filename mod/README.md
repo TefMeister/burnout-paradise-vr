@@ -1,21 +1,26 @@
 # Burnout Paradise VR
 
+> ### ⏸️ Paused (2026-11-04)
+>
+> **Paused for now**, so that a few other games get all the time.
+>
+> Work on this project is paused. Everything here stays as it was for anyone who wants to read it.
+
 A VR conversion mod for **Burnout Paradise Remastered** (2018 remaster of the
 2008 original, Criterion Games / Stellar Entertainment) — the goal is
 cockpit-view racing with real head tracking, not a flat screen bolted into a
 headset.
 
-> **Status: work in progress, nothing playable released yet.** Our add-on runs inside the game and
-> draws the picture for each eye from its own position; the latest work made the headlights right in
+> **Status when paused: nothing playable released.** Our add-on runs inside the game and
+> draws the picture for each eye from its own position; the last work made the headlights right in
 > each eye at night. Not in a headset yet.
 
 ## What this will be
 
 Burnout Paradise runs on Criterion's own proprietary in-house engine — not
 licensed RenderWare, despite Criterion's earlier RenderWare-era history; this
-is a distinct, later in-house engine. How the VR conversion is built (proxy
-DLL, hook point, render path) is still to be determined by the engine
-research this project starts with. As with our other conversions, the
+is a distinct, later in-house engine. How the VR conversion is built is in the
+engine research. As with our other conversions, the
 playable mod is almost the by-product — the real goal is the knowledge
 gained on the way there, written down and shared so anyone can do the same
 for any game. See the
