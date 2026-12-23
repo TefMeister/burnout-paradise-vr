@@ -65,3 +65,7 @@ just grateful to have learned from it.
 ## Sources (2026-10-26)
 
 - **BurnoutDecomp** contributors, b5-decomp and BP-Decomp_Workflow (PC build docs) — https://github.com/BurnoutDecomp
+
+## Sources (2026-12-23)
+
+- **MonsterDeadWood**, BUrnOutPvr (README, project status, releases): https://github.com/Monsterdeadwood/BUrnOutPvr

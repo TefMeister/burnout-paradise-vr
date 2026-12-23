@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-11-14 (check-ins beside the Keeper's sweep of the same day) — CHECK-IN.** Inbox empty; one search found no Burnout Paradise VR mod (vorpX guide only). Nothing new.
+**Last `/gr` pass: 2026-12-23 — CHECK-IN.** Inbox empty. **NEW: someone else's VR mod exists**, MonsterDeadWood's BUrnOutPvr (head-tracked stereo, driving with VR controllers, cockpit with glass and mirrors; its own notes say not yet judged in a real headset). Watch-list drop left; this project was already parked.
+
+_Previous: **Last `/gr` pass: 2026-11-14 (check-ins beside the Keeper's sweep of the same day) — CHECK-IN.** Inbox empty; one search found no Burnout Paradise VR mod (vorpX guide only). Nothing new._
 
 _Previous: **Last `/gr` pass: 2026-11-07 (estate sweep) — CHECK-IN.** Inbox empty; one combined search found no Burnout Paradise VR mod (only a vorpX guide). Nothing new._
 
